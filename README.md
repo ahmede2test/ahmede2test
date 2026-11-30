@@ -5,7 +5,7 @@
 <br>
 
 <h1 align="center">✨ Ahmed Osman El-Sisi | Mobile App Developer</h1>
-<p align="center">**Mastering** high-performance mobile architectures, specializing in **Flutter** cross-platform development, **API Integration**, and robust **MySQL** data solutions. 🔥</p>
+<p align="center">*Mastering* high-performance mobile architectures, specializing in *Flutter* cross-platform development, *API Integration*, and robust *MySQL*data solutions. 🔥</p>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F3FF&center=true&vCenter=true&width=600&lines=Flutter+Developer;API+Integration+Expert;Mobile+App+Architect;MySQL+Database+Specialist;Clean+Code+Advocate" />
